@@ -1,0 +1,17 @@
+.pagina-usuario {
+  min-height: 100vh;
+  background-color: #f4f6fb;
+}
+
+.avatar-circulo {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: #2c3e6b;
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

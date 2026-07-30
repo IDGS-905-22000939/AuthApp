@@ -1,0 +1,35 @@
+<div class="modal d-block" tabindex="-1" style="background-color: rgba(0,0,0,0.5);">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content border-0 shadow">
+      <div class="modal-header" style="background-color: #2c3e6b;">
+        <h5 class="modal-title text-white">Registro de Usuario</h5>
+        <button type="button" class="btn-close btn-close-white" (click)="onCancelar()"></button>
+      </div>
+      <div class="modal-body">
+        @if (mensajeError) {
+          <div class="alert alert-danger">{{ mensajeError }}</div>
+        }
+
+        <div class="mb-3">
+          <label class="form-label">Nombre completo</label>
+          <input type="text" class="form-control" [(ngModel)]="nombreCompleto" placeholder="Nombre completo" />
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control" [(ngModel)]="email" placeholder="Email" />
+        </div>
+
+        <div class="mb-1">
+          <label class="form-label">Password</label>
+          <input type="password" class="form-control" [(ngModel)]="password" placeholder="Password" />
+        </div>
+        <p class="small text-muted">Mínimo 8 caracteres, con mayúscula, minúscula, número y símbolo.</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-outline-secondary" (click)="onCancelar()">Cancelar</button>
+        <button class="btn text-white" style="background-color: #2c3e6b;" (click)="onRegistrar()">Registrar</button>
+      </div>
+    </div>
+  </div>
+</div>
